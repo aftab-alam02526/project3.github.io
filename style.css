@@ -1,0 +1,384 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1a1c19;
+  color: #B1A592;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  width: 100%;
+  background-color: #1a1c19;
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+}
+
+.nav-container {
+  width: 95%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  gap: 20px;           
+  border: 1px solid #B1A592;
+  border-radius: 50px;
+  padding: 9px 15px;
+}
+
+/* ===== LOGO ===== */
+.logo {
+  background-color: #323025;
+  color: #B1A592;
+  padding: 15px 30px;       
+  border-radius: 30px;
+  font-weight: bold;
+  text-align: center;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links {
+  display: flex;
+  gap: 10px;                  
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #B1A592;
+  padding: 12px 20px;          
+  border-radius: 30px;
+  border: 1px solid #B1A592;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #B1A592;
+  color: #1a1c19;
+}
+
+/* ===== CONTACT BUTTON ===== */
+.contact-btn {
+  text-decoration: none;
+  color: #B1A592;
+  padding: 12px 20px;         
+  border-radius: 50px;
+  border: 1px solid #B1A592;
+  transition: all 0.3s ease;
+  margin-left: auto;           
+}
+
+.contact-btn:hover {
+  background-color: #B1A592;
+  color: #1a1c19;
+}
+
+
+/* ===== COL-1 ===== */
+.col-container {
+  width: 95%;
+  max-width: 1400px;
+  margin: 30px auto 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.col-1 {
+  background-color: #DFD6C5;
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+  border-radius: 30px;
+  padding: 20px;
+  width: 570px;
+  height: 780px;
+}
+
+.col-1 .location{
+  
+  color: #333333;
+  padding: 5px 15px;
+  border: 1px solid #323025;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+  max-width: fit-content;
+}
+
+.col-1 img {
+  width: 100%;
+  height: 590px;
+  padding-top:10px ;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.col-1 .line {
+  width: 100%;
+  height: 1px;
+  background-color: #333333;
+  margin: 20px 0;
+  border-radius: 2px;
+}
+
+.col-1-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: #333333;
+  font-size: 16px;
+  cursor: pointer; 
+}
+
+.col-1-footer .arrow {
+  display: inline-block;   
+  font-size: 18px;
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+.col-1-footer:hover .arrow {
+  transform: translateX(6px);
+}
+
+/* ===== COL-2 ===== */
+.col-2 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 300px;
+  background: #8E886D;
+  border-radius: 20px;
+}
+
+.col-2-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.col-2-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  flex: 1;
+  max-width: 320px;
+}
+
+/* LOCATION BADGE */
+.col-2-left .location {
+  background: #8E886D;
+  color: #323025;
+  padding: 5px 15px;
+  border: 1px solid #323025;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+  max-width: fit-content;
+}
+
+.col-2-left h1 {
+  font-size: 24px;
+  color: #323025;
+  margin: 0;
+}
+
+.col-2-left .description {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  margin: 0;
+  max-width: 320px;
+}
+
+/* ===== Right Image Section ===== */
+.col-2-image img {
+  width: 500px;
+  height: 200px;
+  border-radius: 15px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Divider Line ===== */
+.col-2 .line {
+  width: 100%;
+  height: 1px;
+  background-color: #333333;
+  margin: 0;
+}
+
+/* ===== Footer ===== */
+.col-2-footer {
+  margin: 15px 15px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: #333333;
+  font-size: 16px;
+  cursor: pointer; 
+}
+
+.col-2-footer .arrow {
+  display: inline-block;   
+  font-size: 18px;
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+.col-2-footer:hover .arrow {
+  transform: translateX(6px);
+}
+
+/* Container holding the two boxes in a row */
+.vintage-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;           
+  margin-top: 20px;    
+  flex-wrap: wrap;     
+  justify-content: flex-start;
+}
+
+/* Common box styling for both boxes */
+.vintage-box, .portrait-box {
+  border-radius: 20px;
+  margin: 10px 0;
+  padding: 20px;
+  flex: 0 0 300px;
+  height: 450px;   
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;           
+}
+
+.portrait-box {
+  background-color: #916E58; 
+  color: #333333;
+}
+
+.vintage-painting-box {
+  background-color: #B1A48E;
+  color: #333333;
+}
+
+.vintage-box .box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vintage-box .tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid #333333;
+  border-radius: 30px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Icon in header */
+.vintage-box .icon {
+  width: 90px;
+  height: 90px;
+}
+
+.portrait-box img {
+  width: 100%;
+  height: 120px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.vintage-painting-box img {
+  width: 100%;
+  height: 150px;
+  border-radius: 50px;
+  object-fit: cover;
+}
+
+/* Divider line */
+.vintage-box .line,
+.portrait-box .line {
+  width: 100%;
+  height: 1px;          
+  background-color: #333333; 
+  margin: 10px 0;         
+  display: block;
+  border: none;             
+  font-weight: normal; 
+  margin-bottom: 10px;      
+
+}
+
+.vintage-box .box-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.vintage-box .box-footer .arrow {
+  display: inline-block;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.vintage-box .box-footer:hover .arrow {
+  transform: translateX(6px);
+}
+
+.vintage-box h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.vintage-box p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .col-container {
+    flex-direction: column;
+  }
+
+  .col-1, .col-2 {
+    width: 100%;
+  }
+
+  .col-2 .content-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .col-2 .content-row img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .col-2 .sub-boxes {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
